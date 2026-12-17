@@ -25,4 +25,4 @@
 Ответ: В сумме мы складываем сами числа, а при подсчёте прибавляем по 1 за каждый подходящий элемент
 
 Результат
-![alt text](image.png)
+<img width="200" height="293" alt="image" src="https://github.com/user-attachments/assets/b042806e-c0ba-4d41-aec9-a366005567f9" />
